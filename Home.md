@@ -7,5 +7,6 @@ Building it presented a lot of unique challenges and was pretty fun.
 The API is being hosted on Nest and can be accessed through `https://battleships.pbhak.hackclub.app`.
 For the most part (with the exception of `/board', which is plain text) all responses from the server will be in JSON.
 
+## Errors
 Possible HTTP error codes that can be returned by the server are 404 (endpoint does not exist), 400 (invalid request), or 500 (internal server error).
 A 404 or 400 error code indicates client-side error, but a 500 error indicates an error in the code itself (please contact me or create an issue on this repo if that happens).
