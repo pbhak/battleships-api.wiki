@@ -4,7 +4,7 @@ This wiki provides documentation for the battleships API.
 Initially I started building it with express.js, but decided to switch languages and went with Sinatra, a Ruby API library, instead.
 Building it presented a lot of unique challenges and was pretty fun.
 
-## How to use this wiki
+## How to use the API
 The API is being hosted on Nest and can be accessed through `https://battleships.pbhak.hackclub.app`.
 For the most part (with the exception of `/board`, which is plain text) all responses from the server will be in JSON. \
 Due to Sinatra recognizing a trailing slash as a separate endpoint, all endpoints should be used without a trailing slash (ex. `/games` instead of `/games/`).
