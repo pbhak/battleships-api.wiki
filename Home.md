@@ -6,7 +6,7 @@ Building it presented a lot of unique challenges and was pretty fun.
 
 ## How to use this wiki
 The API is being hosted on Nest and can be accessed through `https://battleships.pbhak.hackclub.app`.
-For the most part (with the exception of `/board`, which is plain text) all responses from the server will be in JSON.
+For the most part (with the exception of `/board`, which is plain text) all responses from the server will be in JSON. \
 Due to Sinatra recognizing a trailing slash as a separate endpoint, all endpoints should be used without a trailing slash (ex. `/games` instead of `/games/`).
 
 ## Errors
