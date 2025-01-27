@@ -1,7 +1,7 @@
 ## Introduction
 This wiki provides documentation for the battleships API.
 ### Building the API
-Initially I started building it with express.js, but decided to switch languages and went with Sinatra, a Ruby API library, instead.
+Initially I started building it with express.js, but decided to switch languages and went with [Sinatra](https://sinatrarb.com/), a Ruby API library, instead.
 Building it presented a lot of unique challenges and was pretty fun.
 
 ## How to use the API
