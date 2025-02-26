@@ -1,3 +1,4 @@
+Docs can be accessed by clicking Requests in the sidebar or clicking [here](https://github.com/pbhak/battleships-api/wiki/Requests).
 ## Introduction
 This wiki provides documentation for the Battleships API.
 ### Building the API
